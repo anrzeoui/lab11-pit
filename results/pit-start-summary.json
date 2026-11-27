@@ -1,0 +1,16 @@
+{
+  "source": "results/pit-start-mutations.xml",
+  "generated": 63,
+  "killed": 17,
+  "survived": 46,
+  "no_coverage": 0,
+  "xml_generated": 63,
+  "xml_killed": 17,
+  "xml_score_percent": 26.984126984126984,
+  "pit_console_line": "Generated 63 mutations Killed 17 (27%)",
+  "status_counts": {
+    "KILLED": 17,
+    "SURVIVED": 46
+  },
+  "score_percent": 27.0
+}

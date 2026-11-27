@@ -53,6 +53,7 @@
           </dependency>
         </dependencies>
         <configuration>
+          <outputFormats><param>HTML</param><param>XML</param></outputFormats>
           <targetClasses><param>mn.edu.must.sqat.*</param></targetClasses>
           <targetTests><param>mn.edu.must.sqat.*</param></targetTests>
           <mutators><value>STRONGER</value></mutators>
