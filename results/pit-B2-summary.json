@@ -1,0 +1,15 @@
+{
+  "source": "results/pit-B2-mutations.xml",
+  "generated": 63,
+  "killed": 63,
+  "survived": 0,
+  "no_coverage": 0,
+  "xml_generated": 63,
+  "xml_killed": 63,
+  "xml_score_percent": 100.0,
+  "pit_console_line": "Generated 63 mutations Killed 63 (100%)",
+  "status_counts": {
+    "KILLED": 63
+  },
+  "score_percent": 100.0
+}
