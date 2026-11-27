@@ -5,3 +5,4 @@ target/
 stages/
 __pycache__/
 *.pyc
+scripts/
